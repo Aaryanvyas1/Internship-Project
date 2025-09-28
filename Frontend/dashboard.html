@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Alignbox Chat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-page">
+    <div class="dashboard-container fade-in" id="dashboard-container">
+        <h2 id="welcome-message" class="fade-in">Welcome!</h2>
+        <p id="dashboard-error" class="error-text"></p>
+
+        <div id="user-view" class="hidden fade-in">
+            <div class="action-box">
+                <h3>Create a New Room</h3>
+                <button id="create-room-btn" class="btn">Create Room</button>
+            </div>
+            <div class="action-box">
+                <h3>Join a Room</h3>
+                <form id="user-join-form">
+                    <input type="text" id="user-room-code" placeholder="Enter Room Code" required>
+                    <button type="submit" class="btn">Join</button>
+                </form>
+            </div>
+        </div>
+
+        <div id="guest-view" class="hidden fade-in">
+            <div class="action-box">
+                <h3>Join a Room</h3>
+                <form id="guest-join-form">
+                    <input type="text" id="guest-room-code" placeholder="Enter Room Code" required>
+                    <button type="submit" class="btn">Join Room</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    
+    <script src="main.js"></script>
+</body>
+</html>

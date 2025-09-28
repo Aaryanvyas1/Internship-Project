@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat Room - Alignbox</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="chat-app-container" id="chat-app-container">
+        <header class="chat-header fade-in">
+            <div class="room-info">
+                <a href="/Frontend/dashboard.html" class="back-button">←</a>
+                <img id="room-avatar" src="" alt="Room Avatar" class="room-avatar">
+                <h2 id="room-name">Chat Room</h2>
+            </div>
+            <div id="room-code-display" class="room-code-display"></div>
+        </header>
+
+        <div class="chat-body fade-in">
+            <div class="chat-main">
+                <main id="chat-messages" class="chat-messages"></main>
+                <footer class="chat-input-area">
+                    <form id="message-form" class="message-form">
+                        <input type="file" id="attachment-input" style="display: none;">
+                        <label for="attachment-input" class="attachment-btn">📎</label>
+                        <input type="text" id="message-input" placeholder="Type a message..." autocomplete="off">
+                        <button type="button" id="anon-btn" class="anon-btn" title="Send Anonymously">
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 0 24 24" width="24px" fill="currentColor"><path d="M0 0h24v24H0z" fill="none"/><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-2-3.5h5v-1h-5v1zm-1.5-3h8v-1h-8v1zM8 9c0-2.21 1.79-4 4-4s4 1.79 4 4-1.79 4-4 4-4-1.79-4-4z"/></svg>
+                        </button>
+                        <button type="submit" class="send-btn">Send</button>
+                    </form>
+                </footer>
+            </div>
+
+            <aside class="file-viewer">
+                <h3>Attachments</h3>
+                <div class="chat-filters">
+                    <button class="filter-btn active" data-filter="images">Images</button>
+                    <button class="filter-btn" data-filter="files">Files</button>
+                </div>
+                <div id="file-viewer-content" class="file-viewer-content">
+                    </div>
+            </aside>
+        </div>
+    </div>
+
+    <div id="lightbox-modal" class="modal hidden">
+        <span class="close-btn">&times;</span>
+        <img class="modal-content" id="lightbox-image">
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
